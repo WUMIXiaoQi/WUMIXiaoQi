@@ -23,8 +23,9 @@
 
 <li>Currently：Daily use of multiple programming languages，and sometimes also look into other technologies ~miao~.</li> 
 
-<li>Also: <a href="https://github.com/linuxuigm">@linuxuigm</a>, <strong>GNU/Linux</strong> Enthusiast</li>
+<li>Also: <a href="https://github.com/linuxuigm">@linuxuigm</a>, <strong>GNU/Linux</strong> Enthusiast, and also <strong><a href="http://www.gzyesi.com">Yeesi Automation</a></strong> — welcome to discuss cooperation with Yeesi.</li>
 
+<li>Tech Stack:Python、C、C++、Go、Assembly、JavaScript、HTML、CSS、PHP、Bash·and so on……</li> 
 <li>Tech Stack:Python、C、Go、Assembly、Bash、Solidity · and so on……</li> 
 
 <li>About my socials: I'm not very good at bragging, but you're very welcome to chat with me Whether it's about technology or daily life, I'll reply seriously when I see.</li> 
@@ -37,6 +38,16 @@
 <img src="img/199a2b6d0812ee0a60d1bd3a99a8f247.png" width="488" />
 <br/>
 <br/>
+
+  <h3>Contact me in China~♪（≧∇≦）</h3>  
+<ul>    
+<li>E-mail:401817506@qq.com</li>    
+<li>X: @XiaoQi94WUMI</li>    
+<li>E-mail:xiaoqi520umi@gmail.com</li>    
+<li>QQ: 3565502112</li>  
+<li>Facebook:https://www.facebook.com/share/1BExzXEovh/?mibextid=wwXIfr</li>  
+<li><a href="Facebook:https://www.facebook.com/share/1BExzXEovh/?mibextid=wwXIfr"><em><strong>Facebook:XiaoQi</strong></em></a></li>
+</ul>
 
 
 <h1>Here is an interesting story about one of my friends.^_^</h1>  
@@ -59,7 +70,7 @@
 <img src="img/YILAINA.png" width="260" align="right" />
 <br/>
 <div align="center"> <img width="400" src="https://count.kjchmc.cn/get/@:XiaoQiWUMI theme=gelbooru" /> </div>
-<sub>“People with evil intent can do evil things without lying. And not all liars are evil.” – Elaina&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;contact : 藏起来啦</sub>
+<sub>“People with evil intent can do evil things without lying. And not all liars are evil.” – Elaina&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;contact : 401817506@qq.com</sub>
 <br/><br/>
 <p align='center'>
 <a href="#"><img src="https://img.shields.io/badge/%23-4b0f08?style=for-the-badge"/></a> <a href="https://blog.rei.my.id"><img src="https://img.shields.io/badge/WEBSITE-4b0f08?style=for-the-badge"/></a> <a href="https://facebook.com/elliottophellia"><img src="https://img.shields.io/badge/FACEBOOK-4b0f08?style=for-the-badge"/></a> <a href="https://twitter.com/elliottophellia"><img src="https://img.shields.io/badge/TWITTER-4b0f08?style=for-the-badge"/></a> <a href="https://instagram.com/elliottophellia"><img src="https://img.shields.io/badge/INSTAGRAM-4b0f08?style=for-the-badge"/></a> <a href="https://threads.net/@elliottophellia"><img src="https://img.shields.io/badge/THREAD-4b0f08?style=for-the-badge"/></a> <a href="https://t.me/elliottophellia"><img src="https://img.shields.io/badge/TELEGRAM-4b0f08?style=for-the-badge"/></a> <a href="https://linkedin.com/in/elliottophellia"><img src="https://img.shields.io/badge/LINKEDIN-4b0f08?style=for-the-badge"/></a> <a href="#"><img src="https://img.shields.io/badge/%23-4b0f08?style=for-the-badge"/></a>
