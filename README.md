@@ -45,7 +45,6 @@
 <li>Little nest:https://key.azur-lane.cn/</li> 
 <li>X: @XiaoQi94WUMI</li>    
 <li>E-mail:xiaoqi520umi@gmail.com</li>    
-<li>QQ: 3565502112</li>  
 <li>Facebook:https://www.facebook.com/share/1BExzXEovh/?mibextid=wwXIfr</li>  
 <li><a href="Facebook:https://www.facebook.com/share/1BExzXEovh/?mibextid=wwXIfr"><em><strong>Facebook:XiaoQi</strong></em></a></li>
 </ul>
