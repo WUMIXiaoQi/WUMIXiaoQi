@@ -21,9 +21,9 @@
 
 <li>Also: <a href="https://github.com/linuxuigm">@linuxuigm</a>, <strong>GNU/Linux</strong> Enthusiast, and also <strong><a href="http://www.gzyesi.com">Yeesi Automation</a></strong> — welcome to discuss cooperation with Yeesi.</li>
 
-<li>Tech Stack:Python、C、Go、Assembly、Bash、Solidity · and so on……</li> 
+<li>Tech Stack:????////He’s a big sleeper</li> 
 
-<li>About my socials: I'm not very good at bragging, but you're very welcome to chat with me Whether it's about technology or daily life, I'll reply seriously when I see.</li> 
+<li>About my socials:very welcome to chat with me Whether it's about technology or daily life, I'll reply seriously when I see.</li> 
 
 <li>！！My daily communication languages are shown in the pie chart on the right.^-^</li> 
 
